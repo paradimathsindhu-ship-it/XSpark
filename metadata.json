@@ -1,0 +1,10 @@
+{
+  "name": "SafeMed",
+  "description": "Deterministic medicine name-trap check over team-checked ingredient records. Verdicts: STOP, AMBIGUOUS, MATCHES, CANNOT VERIFY. Ingredient match is not a safety guarantee.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "DETERMINISTIC_TEAM_CHECKED_RECORDS"
+  ]
+}

@@ -1,7 +1,8 @@
 # SafeMed check API contract
 
-This is the only shared contract between `safemed/` (the deployable app/API)
-and `sample-partner/` (a testing example only). There are no code imports
+This is the only shared contract between SafeMed at the repository root
+(the deployable app/API) and `sample-partner/` (a testing example only).
+There are no code imports
 between them; a partner integrates over HTTP only.
 
 ## POST /api/check

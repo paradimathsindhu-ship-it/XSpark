@@ -1,5 +1,12 @@
 # SafeMed — medicine name-trap check API
 
+SafeMed is a medicine name-safety API that checks whether the medicine
+in a cart matches the prescribed medicine by ingredient, and returns
+STOP / AMBIGUOUS / MATCHES / CANNOT VERIFY with a detailed reason.
+
+- **Live SafeMed:** https://safemed-final-check.vercel.app/
+- **MediKart sample store:** https://sample-medicine-store.vercel.app/
+
 ## The problem
 
 Some medicine brand names look or sound almost the same, but the
@@ -48,12 +55,11 @@ with any real store, pharmacy, or company.
 ## Folder structure
 
 ```text
-safemed-final/
-  safemed/          Main SafeMed app + API. This is the deploy root.
-    api/            Vercel serverless endpoints (check, health, database, ...)
-    api/_data/      Compact team-checked records JSON used by the API
-    src/            Existing SafeMed screens (React/Vite)
-    tests/          Node tests for the verdict logic and screen API flows
+.                   Main SafeMed app + API (repository root)
+  api/              Vercel serverless endpoints (check, health, database, ...)
+  api/_data/        Compact team-checked records JSON used by the API
+  src/              Existing SafeMed screens (React/Vite)
+  tests/            Node tests for the verdict logic and screen API flows
   sample-partner/   Testing example only. Shows how a store calls the API.
   shared/           API contract and types only. No shared runtime code.
   README.md         This file.
@@ -84,10 +90,9 @@ HTTP only, and `shared/` contains only the contract/types.
 
 ## Run steps
 
-SafeMed app + API (deploy root is `safemed/`):
+SafeMed app + API (run from the repository root):
 
 ```bash
-cd safemed
 npm install
 npm test           # verdict + screen-flow tests
 npm run typecheck
@@ -102,6 +107,12 @@ node sample-partner/check-example.mjs
 # or against a local deployment:
 SAFEMED_API_BASE=http://localhost:3000 node sample-partner/check-example.mjs
 ```
+
+## Vercel deployment
+
+- SafeMed Vercel project: **Root Directory = `.`** (repository root).
+- MediKart is a **separate Vercel project** and calls the SafeMed API
+  over HTTP at checkout.
 
 ## API contract
 
