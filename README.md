@@ -1,3 +1,5 @@
+![SafeMed banner](docs/screenshots/safemed-banner.png)
+
 # SafeMed — medicine name-trap check API
 
 SafeMed is a medicine name-safety API that checks whether the medicine
@@ -51,6 +53,10 @@ MediKart is a separate sample store. SafeMed and MediKart are kept
 separate; the store calls the SafeMed API at checkout. There is no
 market/store tab inside SafeMed, and this is **not a partnership claim**
 with any real store, pharmacy, or company.
+
+## Demo video
+
+[Watch 36-second SafeMed demo](docs/safemed-demo.mp4)
 
 ## Screenshots
 
