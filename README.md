@@ -195,3 +195,10 @@ the scalability path.
 Original uploaded SafeMed backup is kept untouched separately outside
 this package (secrets excluded), so the original work remains safe
 and this remains one SafeMed project with a sample testing store.
+
+## Team XSpark
+
+- Sagar Naik — https://github.com/sagarnaik220108-beep
+- Karan Raj — https://github.com/karanraj-ux
+- Sindhu Paradimath — https://github.com/paradimathsindhu-ship-it
+- Subhashini — https://github.com/subhaashinimahesh-star
