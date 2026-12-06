@@ -52,6 +52,20 @@ separate; the store calls the SafeMed API at checkout. There is no
 market/store tab inside SafeMed, and this is **not a partnership claim**
 with any real store, pharmacy, or company.
 
+## Screenshots
+
+### SafeMed
+
+![SafeMed home](docs/screenshots/safemed-home.png)
+
+### MediKart sample partner
+
+![MediKart sample store](docs/screenshots/medikart-home.png)
+
+### SafeMed STOP at MediKart checkout
+
+![MediKart checkout STOP verdict](docs/screenshots/medikart-stop-checkout.png)
+
 ## Folder structure
 
 ```text
@@ -62,6 +76,7 @@ with any real store, pharmacy, or company.
   tests/            Node tests for the verdict logic and screen API flows
   sample-partner/   Testing example only. Shows how a store calls the API.
   shared/           API contract and types only. No shared runtime code.
+  docs/screenshots/ SafeMed and MediKart demo screenshots.
   README.md         This file.
 ```
 
