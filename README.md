@@ -1,5 +1,3 @@
-![SafeMed banner](docs/screenshots/safemed-banner.png)
-
 # SafeMed — medicine name-trap check API
 
 SafeMed is a medicine name-safety API that checks whether the medicine
@@ -56,7 +54,11 @@ with any real store, pharmacy, or company.
 
 ## Demo video
 
-[Watch 36-second SafeMed demo](docs/safemed-demo.mp4)
+
+
+https://github.com/user-attachments/assets/601fab5b-624e-4182-a98b-aa6ddf72be75
+
+
 
 ## Screenshots
 
