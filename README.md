@@ -198,7 +198,7 @@ and this remains one SafeMed project with a sample testing store.
 
 ## Team XSpark
 
-- Sagar Naik — https://github.com/sagarnaik220108-beep
+- Sagar Naik (Team Leader) — https://github.com/sagarnaik220108-beep
 - Karan Raj — https://github.com/karanraj-ux
 - Sindhu Paradimath — https://github.com/paradimathsindhu-ship-it
 - Subhashini — https://github.com/subhaashinimahesh-star
